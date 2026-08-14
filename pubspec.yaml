@@ -1,0 +1,20 @@
+name: omnikit_health_fitness_app
+description: "A Flutter health and fitness experience with workouts, nutrition, activity, and wellness screens."
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.12.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  google_fonts: ^8.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
